@@ -4,19 +4,26 @@ I'm a software engineer in Ontario, Canada, studying for an MEng in Software Eng
 
 ## Projects
 
-**Church finance system** (private code, demo on request)
-A web app for a multi-branch church. It covers giving records, PDF receipts with QR verification, expense approvals, budgets, role-based access and a full change history.
+### Church finance system
+
+A web app for a multi-branch church. It covers giving records, PDF receipts with QR verification, expense approvals, budgets, role-based access and a full change history. *Private code, demo on request.*
+
 `TypeScript` `Next.js` `React` `SQLite` `Docker`
 
-**Yoh! social app** (private code, demo on request)
-A mobile social app with user accounts, messaging, notifications and media sharing.
+### Yoh! social app
+
+A mobile social app with user accounts, messaging, notifications and media sharing. *Private code, demo on request.*
+
 `Flutter` `Dart` `Supabase`
 
-**Autonomous rover**
+### Autonomous rover
+
 A small robot that plans its path around obstacles using LiDAR and a Dynamic Window Approach planner.
+
 `ROS 2` `Python` `Raspberry Pi` `ESP32`
 
-**[Python practice projects](https://github.com/keithmavhera-sys/EngineerKeith)**
+### [Python practice projects](https://github.com/keithmavhera-sys/EngineerKeith)
+
 Command-line programs from when I was practising Python fundamentals.
 
 ## Experience
